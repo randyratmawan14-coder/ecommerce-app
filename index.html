@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<title>E-commerce</title>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Rabel Store</div>
+
+    <input type="text" id="search-input" placeholder="Search products">
+
+    <div class="filter">
+        <select id="category-filter">
+            <option value="all">All</option>
+            <option value="audio">Audio</option>
+            <option value="wearable">Wearable</option>
+            <option value="accessories">Accessories</option>
+        </select>
+
+        <select id="sort-filter">
+            <option value="default">Sort</option>
+            <option value="low-high">Price ↑</option>
+            <option value="high-low">Price ↓</option>
+            <option value="a-z">A-Z</option>
+        </select>
+    </div>
+
+    <div class="cart-container">
+        <i class="fa-solid fa-bag-shopping" id="cart-logo"></i>
+        <span id="cart-count">0</span>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Rabel Store , The best way to buy the products you love.</h1>
+    <p>Discover amazing tech with simple design.</p>
+</section>
+
+<!-- PRODUCT -->
+<section id="home">
+    <div id="product-container"></div>
+</section>
+
+<!-- CART SIDEBAR -->
+<div id="cart-sidebar" class="cart-hidden">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <h3>Total: Rp <span id="cart-total">0</span></h3>
+    <a href="cart.html">
+        <button id="checkoutBtn">View Cart</button>
+    </a>
+</div>
+
+<!-- MODAL -->
+<section id="product-modal" class="modal-product hidden">
+    <div class="modal-content">
+        <span id="close-modal">&times;</span>
+        <img id="modal-image">
+        <h2 id="modal-name"></h2>
+        <p id="modal-price"></p>
+
+        <div class="qty-box">
+            <button id="minusBtn">-</button>
+            <span id="qtyNumber">1</span>
+            <button id="plusBtn">+</button>
+        </div>
+
+        <button id="modal-add">Add to cart</button>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h2>Rabel Store</h2>
+            <p>Premium gadgets for modern lifestyle.</p>
+        </div>
+
+        <div class="footer-links">
+            <div>
+                <h4>Shop</h4>
+                <ul>
+                    <li>Audio</li>
+                    <li>Wearable</li>
+                    <li>Accessories</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li>Contact</li>
+                    <li>Help Center</li>
+                    <li>Shipping</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Company</h4>
+                <ul>
+                    <li>About</li>
+                    <li>Careers</li>
+                    <li>Privacy</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Rabel Store. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
