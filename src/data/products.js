@@ -1,39 +1,37 @@
-// DATA 
-
-const products = [
+export const products = [
     {
         id : 1,
         name : 'Wireless Headphone',
         price : 200000,
-        category : 'Audio',
-        image : `./img/headphone.jpg`
+        category : 'audio',
+        image : 'img/headphone.jpg'
     },
     {
         id : 2,
         name : 'Smart Watch',
-        price : 150000,
+        price : 1500000,
         category : 'wearable',
-        image : './img/smartwatch.jpg'
+        image : 'img/smartwatch.jpg',
     },
     {
         id : 3,
         name : 'Gaming Mouse',
-        price : 70000,
+        price : 150000,
         category : 'accessories',
-        image : './img/mouse.jpg'
+        image : '/img/mouse.jpg',
     },
     {
-        id : 4, 
+        id : 4,
         name : 'Mechanical Keyboard',
-        price : 250000,
+        price : 740000,
         category : 'accessories',
-        image : './img/keyboard.jpg'
+        image : '/img/keyboard.jpg',
     },
     {
         id : 5,
         name : 'Gamepad',
-        price : 450000,
+        price : 400000,
         category : 'accessories',
-        image : './img/gamepad.jpg'
+        image : '/img/gamepad.jpg'
     }
 ];
