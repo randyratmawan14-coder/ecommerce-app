@@ -21,7 +21,7 @@ export function CartProvider({children}) {
 
     // setiap kali cart berubah , simpan ke local storage
     useEffect(() => {
-        localStorage.getItem(CART_STORAGE_KEY, JSON.stringify(cart));
+        localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
     }, [cart]);
 
     function addToCart(product , quantity = 1){
